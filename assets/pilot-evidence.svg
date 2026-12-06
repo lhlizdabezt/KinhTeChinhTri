@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="139" viewBox="0 0 760 139" role="img" aria-labelledby="title">
+  <title id="title">Evidence to collect at each stage of a manufacturing technology pilot</title>
+  <rect width="760" height="139" rx="12" fill="#101c2c"/>
+  <g fill="#1e3047" stroke="#4b6482">
+    <rect x="16" y="16" width="232" height="107" rx="8"/>
+    <rect x="264" y="16" width="232" height="107" rx="8"/>
+    <rect x="512" y="16" width="232" height="107" rx="8"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#f1f5f9">
+    <text x="32" y="54">Baseline</text>
+    <text x="280" y="54">Pilot</text>
+    <text x="528" y="54">Follow-up</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#cbdaf0">
+    <text x="32" y="82">Quality, output, downtime</text>
+    <text x="280" y="82">Process change, training</text>
+    <text x="528" y="82">Repeatability, maintenance</text>
+  </g>
+</svg>

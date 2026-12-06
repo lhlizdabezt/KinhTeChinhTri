@@ -1,0 +1,1 @@
+Initial public edition of the 2026 coursework study notes. Includes a historical comparison framework, a manufacturing-pilot diagram, and four linked policy and research sources. Original group and course files stay with their authors.
