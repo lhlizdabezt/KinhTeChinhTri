@@ -1,0 +1,11 @@
+#import "config.typ": *
+#unnum([III. KẾT LUẬN])
+Nghiên cứu các mô hình công nghiệp hóa cho thấy sự biến đổi công cụ lao động luôn gắn với tổ chức sản xuất, cách huy động nguồn lực và quan hệ lợi ích. Mô hình cổ điển ở Anh, Pháp minh họa tiến trình tích lũy kỹ thuật và liên kết ngành qua thời gian dài, đồng thời cho thấy những chi phí xã hội của lịch sử phát triển. Nhật Bản và Hàn Quốc cho thấy khả năng rút ngắn khi nước đi sau có điều kiện học hỏi, nhân lực và tổ chức nâng cấp. Mô hình KHH tập trung ở Liên Xô thể hiện khả năng huy động cho mục tiêu lớn, nhưng cũng đặt ra vấn đề thông tin, động lực và cân đối. Thay thế nhập khẩu và hướng về xuất khẩu là hai định hướng có thể kết hợp để phát triển năng lực sản xuất.
+
+Không thể lựa chọn kinh nghiệm bằng cách sao chép tên mô hình hoặc một công cụ đã từng thành công. Bài học có giá trị phải chỉ ra điều kiện và cơ chế: nguồn lực được huy động ra sao, công nghệ được làm chủ đến đâu, doanh nghiệp học được gì và người lao động được hưởng lợi thế nào. Theo cách tiếp cận của Chương 6, CNH, HĐH ở Việt Nam cần đồng thời phát triển lực lượng sản xuất, chuyển dịch cơ cấu hợp lý và hoàn thiện quan hệ sản xuất.
+
+Các bằng chứng về Việt Nam cho thấy sự mở rộng sản xuất và hội nhập, đồng thời đặt ra yêu cầu nâng nội lực, kỹ năng và liên kết doanh nghiệp. CMCN 4.0 tạo thêm công cụ cho quá trình đó nhưng không thay thế được điện, hạ tầng, nhân lực và quản lý. Ưu tiên cần hướng vào khả năng sử dụng công nghệ để giải quyết vấn đề sản xuất, phát triển nhà cung ứng, tạo việc làm có kỹ năng và sử dụng tài nguyên hiệu quả.
+
+Tiểu luận đề xuất kết hợp vai trò định hướng của Nhà nước với quyền chủ động và trách nhiệm của doanh nghiệp; tổ chức hỗ trợ theo điểm nghẽn và kết quả; gắn hội nhập với học hỏi công nghệ; bảo đảm cân đối giữa ngành, vùng và lợi ích xã hội. Những đề xuất này cần được cụ thể hóa bằng dữ liệu và đánh giá trong từng trường hợp. Phạm vi nghiên cứu hiện tại chủ yếu là so sánh định tính; chưa đủ để xác định hiệu quả nhân quả của từng công cụ chính sách hoặc dự báo thời điểm hoàn thành công nghiệp hóa.
+
+Mục đích cuối cùng của CNH, HĐH là tạo nền tảng vật chất và năng lực con người cho phát triển đất nước. Khi máy móc, tri thức và nguồn lực được chuyển thành năng suất, chất lượng và đời sống tốt hơn, quá trình công nghiệp hóa mới có ý nghĩa đầy đủ về kinh tế và xã hội.

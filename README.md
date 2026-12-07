@@ -9,14 +9,25 @@ The group compared early industrialization, late catch-up, planning, and export-
 | Document | Format | Contents |
 | --- | --- | --- |
 | [Group report](artifacts/Industrialization-Seminar-Report.pdf) | PDF, 34 pages | Definitions, international cases, lessons for Vietnam, and references. |
+| [Report source](report/main.typ) | Typst | Editable chapters, tables, diagrams, and bibliography for the public report. |
 | [Presentation](artifacts/Industrialization-Seminar-Slides.pdf) | PDF, 40 slides | Seminar slides with charts, case comparisons, and linked sources. |
 | [Editable presentation](artifacts/Industrialization-Seminar-Slides.pptx) | PowerPoint, 40 slides | Editable slide objects and speaker notes. |
 
-Start with slides 24–30 for the comparison and the Vietnam data. Use the report for the longer case discussions and the bibliography. The [release downloads](https://github.com/lhlizdabezt/KinhTeChinhTri/releases/tag/v1.1.0) include all three files and their SHA-256 checksums.
+Start with slides 24–30 for the comparison and the Vietnam data. Use the report for the longer case discussions and the bibliography. The [release downloads](https://github.com/lhlizdabezt/KinhTeChinhTri/releases/latest) include the three seminar files, their SHA-256 checksums, and the Typst report source.
 
 ![Bar chart of Vietnam's annual manufacturing value-added growth, 2019 through 2025](assets/vietnam-manufacturing-growth.png)
 
 The chart reproduces the series on slide 27 in English. The National Statistics Office labeled the 2025 figure an estimate in its [January 2026 release, note 9](https://www.nso.gov.vn/tin-tuc-thong-ke/2026/01/thong-cao-bao-chi-tinh-hinh-kinh-te-xa-hoi-quy-iv-va-nam-2025/).
+
+## Rebuild the report
+
+Install [Typst](https://typst.app/) and Times New Roman. From the repository root, run:
+
+```sh
+typst compile --pdf-standard a-2u report/main.typ Industrialization-Seminar-Report.pdf
+```
+
+Typst fetches the pinned Codly packages on the first build. The rebuilt PDF has 34 pages and 88 links. The provided source uses the same public cover and preserves the original Vietnamese text and citation labels.
 
 ## Study notes
 
